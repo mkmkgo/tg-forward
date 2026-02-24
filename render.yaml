@@ -1,0 +1,17 @@
+services:
+  - type: worker
+    name: tg-forward
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: API_ID
+        value: 你的 API ID（后续可在 Render 界面改）
+      - key: API_HASH
+        value: 你的 API HASH
+      - key: SOURCE_ID
+        value: -1002711944804
+      - key: DEST_ID
+        value: -1003886851926
+      - key: PHONE
+        value: +8613800138000
